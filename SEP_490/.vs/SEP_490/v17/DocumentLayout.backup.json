@@ -1,0 +1,1568 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\sep490_webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|solutionrelative:sep490_webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\sep490_webapi\\sep490_webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|solutionrelative:sep490_webapi\\sep490_webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\services\\chatservicev2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\services\\chatservicev2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\model\\models\\evaluation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|solutionrelative:model\\models\\evaluation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\model\\models\\activity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|solutionrelative:model\\models\\activity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\model\\models\\typeactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|solutionrelative:model\\models\\typeactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\sep490_webapi\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|solutionrelative:sep490_webapi\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\sep490_webapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|solutionrelative:sep490_webapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\services\\registrationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\services\\registrationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\sep490_webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|solutionrelative:sep490_webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\dtos\\chatmessage\\chathistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\dtos\\chatmessage\\chathistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\dtos\\addknowledgedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\dtos\\addknowledgedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\dtos\\useraccount\\useraccountlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\dtos\\useraccount\\useraccountlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\model\\models\\useraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|solutionrelative:model\\models\\useraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\model\\models\\chatsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|solutionrelative:model\\models\\chatsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\model\\models\\chatrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|solutionrelative:model\\models\\chatrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\model\\models\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|solutionrelative:model\\models\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\sep490_webapi\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|solutionrelative:sep490_webapi\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70FB8C69-E0BB-41B6-8888-F5DB8A4A8B63}|Data\\Data.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\data\\data\\sepv2context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70FB8C69-E0BB-41B6-8888-F5DB8A4A8B63}|Data\\Data.csproj|solutionrelative:data\\data\\sepv2context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\services\\chatsessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\services\\chatsessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\services\\chathistoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\services\\chathistoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\iservices\\ichathistoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\iservices\\ichathistoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\iservices\\ichatsessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\iservices\\ichatsessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\sep490_webapi\\controllers\\clubcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|solutionrelative:sep490_webapi\\controllers\\clubcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\dtos\\chatmessage\\addchatmessagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\dtos\\chatmessage\\addchatmessagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70FB8C69-E0BB-41B6-8888-F5DB8A4A8B63}|Data\\Data.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\data\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70FB8C69-E0BB-41B6-8888-F5DB8A4A8B63}|Data\\Data.csproj|solutionrelative:data\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\model\\models\\clubinfomation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|solutionrelative:model\\models\\clubinfomation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\model\\models\\memberaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|solutionrelative:model\\models\\memberaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\model\\models\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|solutionrelative:model\\models\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\model\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|solutionrelative:model\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\model\\models\\styleevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|solutionrelative:model\\models\\styleevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\sep490_webapi\\controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|solutionrelative:sep490_webapi\\controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\iservices\\iregistrationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\iservices\\iregistrationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\services\\assigntaskbyclubleader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\services\\assigntaskbyclubleader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70FB8C69-E0BB-41B6-8888-F5DB8A4A8B63}|Data\\Data.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\data\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70FB8C69-E0BB-41B6-8888-F5DB8A4A8B63}|Data\\Data.csproj|solutionrelative:data\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\model\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|solutionrelative:model\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\model\\models\\club.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|solutionrelative:model\\models\\club.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\model\\models\\typeofnews.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|solutionrelative:model\\models\\typeofnews.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\services\\groupservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\services\\groupservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\services\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\services\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\automapper\\chatmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\automapper\\chatmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\automapper\\clubmapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\automapper\\clubmapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\automapper\\mapstatusmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\automapper\\mapstatusmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\iservices\\ichatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\iservices\\ichatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\services\\geminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\services\\geminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\services\\geminiembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\services\\geminiembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\iservices\\igeminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\iservices\\igeminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\iservices\\iembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\iservices\\iembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\AppData\\Local\\Temp\\dqqxhync..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\model\\models\\clubaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|solutionrelative:model\\models\\clubaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\services\\clubservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\services\\clubservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\viewmodel\\registrationstatusvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\viewmodel\\registrationstatusvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\sep490_webapi\\controllers\\activitydetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|solutionrelative:sep490_webapi\\controllers\\activitydetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\iservices\\ijwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\iservices\\ijwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\iservices\\iclubservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\iservices\\iclubservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\iservices\\iclubaccountservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\iservices\\iclubaccountservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\services\\filestorageservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\services\\filestorageservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\iservices\\iassigntaskbyclubleader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\iservices\\iassigntaskbyclubleader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\iservices\\igroupservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\iservices\\igroupservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\sep490_webapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|solutionrelative:sep490_webapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\sep490_webapi\\controllers\\typeofactivitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|solutionrelative:sep490_webapi\\controllers\\typeofactivitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\sep490_webapi\\controllers\\assigntaskbyclubleadercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|solutionrelative:sep490_webapi\\controllers\\assigntaskbyclubleadercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\sep490_webapi\\controllers\\activeofclubcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CB0C54C-18E1-44E9-8CBA-553693980BEB}|SEP490_WebAPI\\SEP490_WebAPI.csproj|solutionrelative:sep490_webapi\\controllers\\activeofclubcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\model\\models\\groupaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F296F6EF-CF0A-4548-847A-619EF140C035}|Model\\Model.csproj|solutionrelative:model\\models\\groupaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\services\\activitydetailofclubservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\services\\activitydetailofclubservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\dtos\\assigntask\\assigntasktomemberdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\dtos\\assigntask\\assigntasktomemberdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\business\\dtos\\assigntask\\assigntasktogroupdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F1B14C1-E5D8-496F-A33C-AEA01C599E4B}|Business\\Business.csproj|solutionrelative:business\\dtos\\assigntask\\assigntasktogroupdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70FB8C69-E0BB-41B6-8888-F5DB8A4A8B63}|Data\\Data.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\data\\migrations\\20251112140034_update_v1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70FB8C69-E0BB-41B6-8888-F5DB8A4A8B63}|Data\\Data.csproj|solutionrelative:data\\migrations\\20251112140034_update_v1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70FB8C69-E0BB-41B6-8888-F5DB8A4A8B63}|Data\\Data.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\data\\migrations\\20251113042240_update1311_v1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70FB8C69-E0BB-41B6-8888-F5DB8A4A8B63}|Data\\Data.csproj|solutionrelative:data\\migrations\\20251113042240_update1311_v1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70FB8C69-E0BB-41B6-8888-F5DB8A4A8B63}|Data\\Data.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\data\\migrations\\20251125143314_update_v2511_v2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70FB8C69-E0BB-41B6-8888-F5DB8A4A8B63}|Data\\Data.csproj|solutionrelative:data\\migrations\\20251125143314_update_v2511_v2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70FB8C69-E0BB-41B6-8888-F5DB8A4A8B63}|Data\\Data.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\data\\migrations\\20251125140356_update_v2511_v1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70FB8C69-E0BB-41B6-8888-F5DB8A4A8B63}|Data\\Data.csproj|solutionrelative:data\\migrations\\20251125140356_update_v2511_v1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70FB8C69-E0BB-41B6-8888-F5DB8A4A8B63}|Data\\Data.csproj|d:\\dev_chatbot_2411_v1\\sep_490\\data\\migrations\\20251125134918_update_v2511.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70FB8C69-E0BB-41B6-8888-F5DB8A4A8B63}|Data\\Data.csproj|solutionrelative:data\\migrations\\20251125134918_update_v2511.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 275,
+          "SelectedChildIndex": 58,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{873151d0-cf2e-48cc-b4bf-ad0394f6a3c3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1377497384:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:15:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:16:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:17:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:10:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:9:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:8:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:16:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{588470cc-84f8-4a57-9ac4-86bca0625ff4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1928210406:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:350743133:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:27:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:9:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:15:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:16:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Activity.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\Activity.cs",
+              "RelativeDocumentMoniker": "Model\\Models\\Activity.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\Activity.cs",
+              "RelativeToolTip": "Model\\Models\\Activity.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T03:01:51.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "SEP490_WebAPI\\appsettings.json",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\appsettings.json",
+              "RelativeToolTip": "SEP490_WebAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-04T18:35:11.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ChatHistoryDto.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\DTOs\\ChatMessage\\ChatHistoryDto.cs",
+              "RelativeDocumentMoniker": "Business\\DTOs\\ChatMessage\\ChatHistoryDto.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\DTOs\\ChatMessage\\ChatHistoryDto.cs",
+              "RelativeToolTip": "Business\\DTOs\\ChatMessage\\ChatHistoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:38:59.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "SEP490_WebAPI\\Program.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\Program.cs",
+              "RelativeToolTip": "SEP490_WebAPI\\Program.cs",
+              "ViewState": "AgIAAJEBAAAAAAAAAAAAAJcBAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T18:23:48.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "SEP490_WebAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "SEP490_WebAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABoBAAAAAAAAAAAiwCIBAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T04:02:14.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "SEP490_WebAPI\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "SEP490_WebAPI\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAkwHYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T08:25:05.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SEP490_WebAPI.csproj",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\SEP490_WebAPI.csproj",
+              "RelativeDocumentMoniker": "SEP490_WebAPI\\SEP490_WebAPI.csproj",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\SEP490_WebAPI.csproj",
+              "RelativeToolTip": "SEP490_WebAPI\\SEP490_WebAPI.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-12T06:43:22.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChatServiceV2.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\ChatServiceV2.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\ChatServiceV2.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\ChatServiceV2.cs",
+              "RelativeToolTip": "Business\\Services\\ChatServiceV2.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAswEsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T07:52:44.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Evaluation.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\Evaluation.cs",
+              "RelativeDocumentMoniker": "Model\\Models\\Evaluation.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\Evaluation.cs",
+              "RelativeToolTip": "Model\\Models\\Evaluation.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T07:55:30.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AddKnowledgeDto.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\DTOs\\AddKnowledgeDto.cs",
+              "RelativeDocumentMoniker": "Business\\DTOs\\AddKnowledgeDto.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\DTOs\\AddKnowledgeDto.cs",
+              "RelativeToolTip": "Business\\DTOs\\AddKnowledgeDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:07:38.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TypeActivity.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\TypeActivity.cs",
+              "RelativeDocumentMoniker": "Model\\Models\\TypeActivity.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\TypeActivity.cs",
+              "RelativeToolTip": "Model\\Models\\TypeActivity.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T02:53:13.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RegistrationServices.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\RegistrationServices.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\RegistrationServices.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\RegistrationServices.cs",
+              "RelativeToolTip": "Business\\Services\\RegistrationServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T06:55:20.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ChatRequest.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\ChatRequest.cs",
+              "RelativeDocumentMoniker": "Model\\Models\\ChatRequest.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\ChatRequest.cs",
+              "RelativeToolTip": "Model\\Models\\ChatRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T06:52:31.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ChatMessage.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\ChatMessage.cs",
+              "RelativeDocumentMoniker": "Model\\Models\\ChatMessage.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\ChatMessage.cs",
+              "RelativeToolTip": "Model\\Models\\ChatMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T06:40:23.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IChatHistoryService.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\IServices\\IChatHistoryService.cs",
+              "RelativeDocumentMoniker": "Business\\IServices\\IChatHistoryService.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\IServices\\IChatHistoryService.cs",
+              "RelativeToolTip": "Business\\IServices\\IChatHistoryService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAA0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T06:57:25.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SepV2Context.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Data\\Data\\SepV2Context.cs",
+              "RelativeDocumentMoniker": "Data\\Data\\SepV2Context.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Data\\Data\\SepV2Context.cs",
+              "RelativeToolTip": "Data\\Data\\SepV2Context.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAswHMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T14:01:04.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserAccountListDto.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\DTOs\\UserAccount\\UserAccountListDto.cs",
+              "RelativeDocumentMoniker": "Business\\DTOs\\UserAccount\\UserAccountListDto.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\DTOs\\UserAccount\\UserAccountListDto.cs",
+              "RelativeToolTip": "Business\\DTOs\\UserAccount\\UserAccountListDto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwBAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T08:29:22.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ChatSession.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\ChatSession.cs",
+              "RelativeDocumentMoniker": "Model\\Models\\ChatSession.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\ChatSession.cs",
+              "RelativeToolTip": "Model\\Models\\ChatSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T13:37:10.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserAccount.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\UserAccount.cs",
+              "RelativeDocumentMoniker": "Model\\Models\\UserAccount.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\UserAccount.cs",
+              "RelativeToolTip": "Model\\Models\\UserAccount.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T18:52:32.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ChatHistoryService.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\ChatHistoryService.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\ChatHistoryService.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\ChatHistoryService.cs",
+              "RelativeToolTip": "Business\\Services\\ChatHistoryService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwEkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T06:57:46.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ChatSessionService.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\ChatSessionService.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\ChatSessionService.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\ChatSessionService.cs",
+              "RelativeToolTip": "Business\\Services\\ChatSessionService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAwwEQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T13:38:57.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\Controllers\\ChatController.cs",
+              "RelativeDocumentMoniker": "SEP490_WebAPI\\Controllers\\ChatController.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\Controllers\\ChatController.cs",
+              "RelativeToolTip": "SEP490_WebAPI\\Controllers\\ChatController.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAkwEEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T07:01:27.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "20251125143314_Update_v2511_v2.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Data\\Migrations\\20251125143314_Update_v2511_v2.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20251125143314_Update_v2511_v2.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Data\\Migrations\\20251125143314_Update_v2511_v2.cs",
+              "RelativeToolTip": "Data\\Migrations\\20251125143314_Update_v2511_v2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T14:33:14.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IChatSessionService.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\IServices\\IChatSessionService.cs",
+              "RelativeDocumentMoniker": "Business\\IServices\\IChatSessionService.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\IServices\\IChatSessionService.cs",
+              "RelativeToolTip": "Business\\IServices\\IChatSessionService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T13:38:22.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "20251125140356_Update_v2511_v1.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Data\\Migrations\\20251125140356_Update_v2511_v1.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20251125140356_Update_v2511_v1.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Data\\Migrations\\20251125140356_Update_v2511_v1.cs",
+              "RelativeToolTip": "Data\\Migrations\\20251125140356_Update_v2511_v1.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T14:03:56.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ClubController.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\Controllers\\ClubController.cs",
+              "RelativeDocumentMoniker": "SEP490_WebAPI\\Controllers\\ClubController.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\Controllers\\ClubController.cs",
+              "RelativeToolTip": "SEP490_WebAPI\\Controllers\\ClubController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAuwEcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T07:44:28.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "20251125134918_Update_v2511.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Data\\Migrations\\20251125134918_Update_v2511.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20251125134918_Update_v2511.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Data\\Migrations\\20251125134918_Update_v2511.cs",
+              "RelativeToolTip": "Data\\Migrations\\20251125134918_Update_v2511.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T13:49:18.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AddChatMessageDto.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\DTOs\\ChatMessage\\AddChatMessageDto.cs",
+              "RelativeDocumentMoniker": "Business\\DTOs\\ChatMessage\\AddChatMessageDto.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\DTOs\\ChatMessage\\AddChatMessageDto.cs",
+              "RelativeToolTip": "Business\\DTOs\\ChatMessage\\AddChatMessageDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T13:46:46.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Data\\Data\\SeedData.cs",
+              "RelativeDocumentMoniker": "Data\\Data\\SeedData.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Data\\Data\\SeedData.cs",
+              "RelativeToolTip": "Data\\Data\\SeedData.cs",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAAAMQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T13:07:53.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ClubInfomation.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\ClubInfomation.cs",
+              "RelativeDocumentMoniker": "Model\\Models\\ClubInfomation.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\ClubInfomation.cs",
+              "RelativeToolTip": "Model\\Models\\ClubInfomation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T13:27:07.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Staff.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\Staff.cs",
+              "RelativeDocumentMoniker": "Model\\Models\\Staff.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\Staff.cs",
+              "RelativeToolTip": "Model\\Models\\Staff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T13:27:04.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Model\\Models\\Student.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\Student.cs",
+              "RelativeToolTip": "Model\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T13:26:59.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "StyleEvent.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\StyleEvent.cs",
+              "RelativeDocumentMoniker": "Model\\Models\\StyleEvent.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\StyleEvent.cs",
+              "RelativeToolTip": "Model\\Models\\StyleEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T13:26:59.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IRegistrationServices.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\IServices\\IRegistrationServices.cs",
+              "RelativeDocumentMoniker": "Business\\IServices\\IRegistrationServices.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\IServices\\IRegistrationServices.cs",
+              "RelativeToolTip": "Business\\IServices\\IRegistrationServices.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwCYAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T07:52:23.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AssignTaskByClubLeader.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\AssignTaskByClubLeader.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\AssignTaskByClubLeader.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\AssignTaskByClubLeader.cs",
+              "RelativeToolTip": "Business\\Services\\AssignTaskByClubLeader.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAIA8wCsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T15:26:45.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "MemberAction.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\MemberAction.cs",
+              "RelativeDocumentMoniker": "Model\\Models\\MemberAction.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\MemberAction.cs",
+              "RelativeToolTip": "Model\\Models\\MemberAction.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAA5wB4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T17:27:06.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "RegistrationController.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\Controllers\\RegistrationController.cs",
+              "RelativeDocumentMoniker": "SEP490_WebAPI\\Controllers\\RegistrationController.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\Controllers\\RegistrationController.cs",
+              "RelativeToolTip": "SEP490_WebAPI\\Controllers\\RegistrationController.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAkwEQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T06:52:57.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Club.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\Club.cs",
+              "RelativeDocumentMoniker": "Model\\Models\\Club.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\Club.cs",
+              "RelativeToolTip": "Model\\Models\\Club.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T07:53:46.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Data\\Repositories\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "Data\\Repositories\\BaseRepository.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Data\\Repositories\\BaseRepository.cs",
+              "RelativeToolTip": "Data\\Repositories\\BaseRepository.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwJsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T08:12:25.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Event.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\Event.cs",
+              "RelativeDocumentMoniker": "Model\\Models\\Event.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\Event.cs",
+              "RelativeToolTip": "Model\\Models\\Event.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAQwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T07:54:26.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "TypeOfNews.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\TypeOfNews.cs",
+              "RelativeDocumentMoniker": "Model\\Models\\TypeOfNews.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\TypeOfNews.cs",
+              "RelativeToolTip": "Model\\Models\\TypeOfNews.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T07:57:21.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "JwtTokenGenerator.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\JwtTokenGenerator.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\JwtTokenGenerator.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\JwtTokenGenerator.cs",
+              "RelativeToolTip": "Business\\Services\\JwtTokenGenerator.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T19:17:00.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "GroupServices.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\GroupServices.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\GroupServices.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\GroupServices.cs",
+              "RelativeToolTip": "Business\\Services\\GroupServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T19:18:42.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ChatMappingProfile.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\AutoMapper\\ChatMappingProfile.cs",
+              "RelativeDocumentMoniker": "Business\\AutoMapper\\ChatMappingProfile.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\AutoMapper\\ChatMappingProfile.cs",
+              "RelativeToolTip": "Business\\AutoMapper\\ChatMappingProfile.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAswBcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:39:28.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "MapStatusMessage.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\AutoMapper\\MapStatusMessage.cs",
+              "RelativeDocumentMoniker": "Business\\AutoMapper\\MapStatusMessage.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\AutoMapper\\MapStatusMessage.cs",
+              "RelativeToolTip": "Business\\AutoMapper\\MapStatusMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T09:51:40.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "20251113042240_Update1311_v1.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Data\\Migrations\\20251113042240_Update1311_v1.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20251113042240_Update1311_v1.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Data\\Migrations\\20251113042240_Update1311_v1.cs",
+              "RelativeToolTip": "Data\\Migrations\\20251113042240_Update1311_v1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T04:22:40.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "Business\\Hubs\\ChatHub.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "Business\\Hubs\\ChatHub.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAADwvyEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:45:45.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ClubMapperProfile.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\AutoMapper\\ClubMapperProfile.cs",
+              "RelativeDocumentMoniker": "Business\\AutoMapper\\ClubMapperProfile.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\AutoMapper\\ClubMapperProfile.cs",
+              "RelativeToolTip": "Business\\AutoMapper\\ClubMapperProfile.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABUAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T09:47:06.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "20251112140034_update_v1.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Data\\Migrations\\20251112140034_update_v1.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20251112140034_update_v1.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Data\\Migrations\\20251112140034_update_v1.cs",
+              "RelativeToolTip": "Data\\Migrations\\20251112140034_update_v1.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:00:34.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IChatService.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\IServices\\IChatService.cs",
+              "RelativeDocumentMoniker": "Business\\IServices\\IChatService.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\IServices\\IChatService.cs",
+              "RelativeToolTip": "Business\\IServices\\IChatService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T06:59:18.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "GeminiService.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\GeminiService.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\GeminiService.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\GeminiService.cs",
+              "RelativeToolTip": "Business\\Services\\GeminiService.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAwwEkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T06:56:46.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAABgVAAAAAAAAAAAhwBEVAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-11-12T07:18:42.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "IGeminiService.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\IServices\\IGeminiService.cs",
+              "RelativeDocumentMoniker": "Business\\IServices\\IGeminiService.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\IServices\\IGeminiService.cs",
+              "RelativeToolTip": "Business\\IServices\\IGeminiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T11:33:53.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "GeminiEmbeddingService.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\GeminiEmbeddingService.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\GeminiEmbeddingService.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\GeminiEmbeddingService.cs",
+              "RelativeToolTip": "Business\\Services\\GeminiEmbeddingService.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwDQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T11:35:09.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "IEmbeddingService.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\IServices\\IEmbeddingService.cs",
+              "RelativeDocumentMoniker": "Business\\IServices\\IEmbeddingService.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\IServices\\IEmbeddingService.cs",
+              "RelativeToolTip": "Business\\IServices\\IEmbeddingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T07:00:01.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "dqqxhync..sql",
+              "DocumentMoniker": "C:\\Users\\Admin\\AppData\\Local\\Temp\\dqqxhync..sql",
+              "ToolTip": "C:\\Users\\Admin\\AppData\\Local\\Temp\\dqqxhync..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-12T06:43:27.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ClubAccount.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\ClubAccount.cs",
+              "RelativeDocumentMoniker": "Model\\Models\\ClubAccount.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\ClubAccount.cs",
+              "RelativeToolTip": "Model\\Models\\ClubAccount.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwCYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T07:13:59.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ClubServices.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\ClubServices.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\ClubServices.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\ClubServices.cs",
+              "RelativeToolTip": "Business\\Services\\ClubServices.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAvwGIAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T19:18:43.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "RegistrationStatusVM.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\ViewModel\\RegistrationStatusVM.cs",
+              "RelativeDocumentMoniker": "Business\\ViewModel\\RegistrationStatusVM.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\ViewModel\\RegistrationStatusVM.cs",
+              "RelativeToolTip": "Business\\ViewModel\\RegistrationStatusVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T09:54:25.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\NotificationService.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\NotificationService.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\NotificationService.cs",
+              "RelativeToolTip": "Business\\Services\\NotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T10:03:47.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\DTOs\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "Business\\DTOs\\LoginDTO.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\DTOs\\LoginDTO.cs",
+              "RelativeToolTip": "Business\\DTOs\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T04:25:06.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "IClubServices.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\IServices\\IClubServices.cs",
+              "RelativeDocumentMoniker": "Business\\IServices\\IClubServices.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\IServices\\IClubServices.cs",
+              "RelativeToolTip": "Business\\IServices\\IClubServices.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T03:41:08.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "IClubAccountServices.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\IServices\\IClubAccountServices.cs",
+              "RelativeDocumentMoniker": "Business\\IServices\\IClubAccountServices.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\IServices\\IClubAccountServices.cs",
+              "RelativeToolTip": "Business\\IServices\\IClubAccountServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T03:41:04.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "FileStorageServices.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\FileStorageServices.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\FileStorageServices.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\FileStorageServices.cs",
+              "RelativeToolTip": "Business\\Services\\FileStorageServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T19:18:42.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "IJwtTokenGenerator.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\IServices\\IJwtTokenGenerator.cs",
+              "RelativeDocumentMoniker": "Business\\IServices\\IJwtTokenGenerator.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\IServices\\IJwtTokenGenerator.cs",
+              "RelativeToolTip": "Business\\IServices\\IJwtTokenGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T19:16:54.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "IGroupServices.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\IServices\\IGroupServices.cs",
+              "RelativeDocumentMoniker": "Business\\IServices\\IGroupServices.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\IServices\\IGroupServices.cs",
+              "RelativeToolTip": "Business\\IServices\\IGroupServices.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA0AAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T19:13:03.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "TypeOfActivityController.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\Controllers\\TypeOfActivityController.cs",
+              "RelativeDocumentMoniker": "SEP490_WebAPI\\Controllers\\TypeOfActivityController.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\Controllers\\TypeOfActivityController.cs",
+              "RelativeToolTip": "SEP490_WebAPI\\Controllers\\TypeOfActivityController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T18:42:54.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "SEP490_WebAPI\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "SEP490_WebAPI\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T18:42:54.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "ActiveOfClubController.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\Controllers\\ActiveOfClubController.cs",
+              "RelativeDocumentMoniker": "SEP490_WebAPI\\Controllers\\ActiveOfClubController.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\Controllers\\ActiveOfClubController.cs",
+              "RelativeToolTip": "SEP490_WebAPI\\Controllers\\ActiveOfClubController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwEsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T18:14:42.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ActivityDetailController.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\Controllers\\ActivityDetailController.cs",
+              "RelativeDocumentMoniker": "SEP490_WebAPI\\Controllers\\ActivityDetailController.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\Controllers\\ActivityDetailController.cs",
+              "RelativeToolTip": "SEP490_WebAPI\\Controllers\\ActivityDetailController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAlwCoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T18:13:42.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "AssignTaskByClubLeaderController.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\Controllers\\AssignTaskByClubLeaderController.cs",
+              "RelativeDocumentMoniker": "SEP490_WebAPI\\Controllers\\AssignTaskByClubLeaderController.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\SEP490_WebAPI\\Controllers\\AssignTaskByClubLeaderController.cs",
+              "RelativeToolTip": "SEP490_WebAPI\\Controllers\\AssignTaskByClubLeaderController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAUwG8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T18:13:36.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "GroupAction.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\GroupAction.cs",
+              "RelativeDocumentMoniker": "Model\\Models\\GroupAction.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Model\\Models\\GroupAction.cs",
+              "RelativeToolTip": "Model\\Models\\GroupAction.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T17:35:28.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "AssignTaskToGroupDTO.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\DTOs\\AssignTask\\AssignTaskToGroupDTO.cs",
+              "RelativeDocumentMoniker": "Business\\DTOs\\AssignTask\\AssignTaskToGroupDTO.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\DTOs\\AssignTask\\AssignTaskToGroupDTO.cs",
+              "RelativeToolTip": "Business\\DTOs\\AssignTask\\AssignTaskToGroupDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T17:26:05.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "AssignTaskToMemberDTO.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\DTOs\\AssignTask\\AssignTaskToMemberDTO.cs",
+              "RelativeDocumentMoniker": "Business\\DTOs\\AssignTask\\AssignTaskToMemberDTO.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\DTOs\\AssignTask\\AssignTaskToMemberDTO.cs",
+              "RelativeToolTip": "Business\\DTOs\\AssignTask\\AssignTaskToMemberDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T17:25:29.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "IAssignTaskByClubLeader.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\IServices\\IAssignTaskByClubLeader.cs",
+              "RelativeDocumentMoniker": "Business\\IServices\\IAssignTaskByClubLeader.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\IServices\\IAssignTaskByClubLeader.cs",
+              "RelativeToolTip": "Business\\IServices\\IAssignTaskByClubLeader.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAcwAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T17:12:36.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "ActivityDetailOfClubServices.cs",
+              "DocumentMoniker": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\ActivityDetailOfClubServices.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\ActivityDetailOfClubServices.cs",
+              "ToolTip": "D:\\Dev_ChatBot_2411_v1\\SEP_490\\Business\\Services\\ActivityDetailOfClubServices.cs",
+              "RelativeToolTip": "Business\\Services\\ActivityDetailOfClubServices.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T15:36:39.054Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 75,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:25:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:26:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:33:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:35:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:36:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:38:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:39:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:40:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:42:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:15:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:22:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:28:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1304,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

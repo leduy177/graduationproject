@@ -1,0 +1,6 @@
+@SEP490_WebAPI_HostAddress = http://localhost:5002
+
+GET {{SEP490_WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

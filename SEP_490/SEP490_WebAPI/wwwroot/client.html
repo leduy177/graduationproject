@@ -1,0 +1,162 @@
+﻿<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <title>SEP490 Realtime Tester</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <style>
+        body {
+            font-family: system-ui,-apple-system,Segoe UI,Roboto,Arial;
+            margin: 24px
+        }
+
+        .row {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            margin: 8px 0
+        }
+
+        input {
+            padding: 8px 10px;
+            width: 560px
+        }
+
+        button {
+            padding: 8px 12px
+        }
+
+        #log {
+            white-space: pre-wrap;
+            border: 1px solid #ddd;
+            padding: 10px;
+            border-radius: 8px;
+            margin-top: 12px;
+            max-height: 320px;
+            overflow: auto;
+            font-family: ui-monospace,Consolas,monospace
+        }
+
+        .status {
+            font-size: 12px;
+            padding: 2px 6px;
+            border-radius: 10px;
+            background: #eee
+        }
+
+        code {
+            background: #f6f6f6;
+            padding: 2px 4px;
+            border-radius: 4px
+        }
+    </style>
+
+    <!-- Tải từ CDN, nếu lỗi thì dùng file local đúng đường dẫn bạn đã tải -->
+    <script>
+        (function loadSignalR() {
+            const tried = [];
+            const sources = [
+                "https://cdn.jsdelivr.net/npm/@microsoft/signalr@8.0.5/dist/browser/signalr.min.js",
+                "https://unpkg.com/@microsoft/signalr@8.0.5/dist/browser/signalr.min.js",
+                "/js/signalr/dist/browser/signalr.js"   // <— fallback LOCAL ĐÃ SỬA
+            ];
+            function tryNext() {
+                if (!sources.length) {
+                    console.error("SignalR: failed to load from all sources:", tried);
+                    alert("Không tải được thư viện SignalR từ CDN & local. Mở DevTools > Network để xem lỗi.");
+                    return;
+                }
+                const src = sources.shift();
+                tried.push(src);
+                const s = document.createElement("script");
+                s.src = src;
+                s.onload = () => { console.log("SignalR loaded from:", src); window.__signalr_loaded = true; };
+                s.onerror = () => { console.warn("Failed to load:", src); tryNext(); };
+                document.head.appendChild(s);
+            }
+            tryNext();
+        })();
+    </script>
+</head>
+<body>
+    <h2>SEP490 Realtime Tester</h2>
+
+    <div class="row">
+        <label>Hub:</label>
+        <select id="hub">
+            <option value="/hubs/notifications">/hubs/notifications (JWT)</option>
+        </select>
+        <span id="st" class="status">disconnected</span>
+    </div>
+
+    <div class="row">
+        <label>JWT:</label>
+        <input id="jwt" placeholder="Dán JWT THÔ (không có 'Bearer ')" />
+        <button id="btnConnect">Connect</button>
+        <button id="btnPing">Ping</button>
+    </div>
+
+    <pre id="log"></pre>
+
+    <script>
+        const $ = id => document.getElementById(id);
+        const log = (m) => { $('log').textContent += `${new Date().toLocaleTimeString()}  ${m}\n`; $('log').scrollTop = $('log').scrollHeight; };
+        const setSt = t => $('st').textContent = t;
+
+        let connection;
+
+        $('btnConnect').onclick = async () => {
+            if (!window.__signalr_loaded || !window.signalR) {
+                alert("SignalR library not loaded — kiểm tra Network xem script nào bị chặn/404/CSP.");
+                return;
+            }
+
+            const hub = $('hub').value;
+            const token = $('jwt').value.trim();
+            if (!token) { alert('Dán JWT vào trước!'); return; }
+
+            if (connection) { try { await connection.stop(); } catch (e) { log('stop prev error: ' + (e?.message || e)); } }
+
+            connection = new signalR.HubConnectionBuilder()
+                .withUrl(hub, { accessTokenFactory: () => token }) // KHÔNG thêm 'Bearer '
+                .withAutomaticReconnect([0, 1000, 2000, 5000])
+                .configureLogging(signalR.LogLevel.Debug)
+                .build();
+
+            // lắng nghe sẵn vài event
+            const on = (name) => connection.on(name, p => log(`${name}: ${JSON.stringify(p)}`));
+            on('pong');
+            on('club.register.submitted');
+            on('club.register.approvedInterview');
+            on('club.register.rejected');
+            on('club.interview.approved');
+            on('club.interview.rejected');
+            on('club.member.approved');
+            on('club.member.rejected');
+            on('club.create.submitted');
+            on('club.create.approved');
+            on('club.create.rejected');
+
+            connection.onclose(e => { setSt('closed'); log('onclose: ' + (e?.message || '(no message)')); });
+            connection.onreconnecting(e => { setSt('reconnecting'); log('onreconnecting: ' + (e?.message || '(no message)')); });
+            connection.onreconnected(id => { setSt('connected'); log('onreconnected, new connectionId: ' + id); });
+
+            try {
+                await connection.start();
+                setSt('connected');
+                log('connected to ' + hub);
+            } catch (e) {
+                setSt('failed');
+                log('start error: ' + (e?.message || e));
+                log('👉 DevTools > Network: xem POST ' + hub + '/negotiate trả gì (401/403/404/CORS).');
+            }
+        };
+
+        $('btnPing').onclick = async () => {
+            if (!connection) return alert('Chưa connect');
+            try { await connection.invoke('Ping', 'hello'); log('Ping invoked'); }
+            catch (e) { log('Ping error: ' + (e?.message || e)); }
+        };
+    </script>
+</body>
+</html>
